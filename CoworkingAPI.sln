@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CoworkingAPI", "CoworkingAPI\CoworkingAPI.csproj", "{3AE4E925-F7DC-498D-87FA-BEE2F3DAC327}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3AE4E925-F7DC-498D-87FA-BEE2F3DAC327}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3AE4E925-F7DC-498D-87FA-BEE2F3DAC327}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3AE4E925-F7DC-498D-87FA-BEE2F3DAC327}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3AE4E925-F7DC-498D-87FA-BEE2F3DAC327}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {13782C5D-6A9C-47DB-B7C4-FD5B8B79CBF7}
+	EndGlobalSection
+EndGlobal
